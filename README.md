@@ -45,7 +45,7 @@ inf2020-tn1-stage-player/
 └── docs/
     ├── tn1_plan_test.xlsx              # Plan de tests détaillé (22/22 PASS)
     ├── schema_stage_player_v2.png      # Mock-up de conception pré-codage
-    └── journal_echanges_ia.md          # Journal synthétique des échanges avec Gemini
+    └── journal_echanges_ia.md          # Journal verbatim complet (5 sessions, 41 échanges)
 ```
 
 > **Note sur les fichiers audio (`src/Mercredi/` et `src/Jeudi/`) :** Pour respecter les droits d'auteur sur un dépôt public, les pistes commerciales utilisées lors des tests locaux ont été remplacées par des fichiers `.mp3` synthétiques libres de droits portant exactement les mêmes noms (`00`–`13` et `00`–`06`), permettant d'exécuter et de tester intégralement les deux applications dès le téléchargement.
